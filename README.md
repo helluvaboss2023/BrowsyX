@@ -1,0 +1,2 @@
+# BrowsyX
+Lightweight, Fast, Private
